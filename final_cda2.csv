@@ -1,0 +1,11 @@
+relationship_id,customer_id,credit_proposal_serial_no,app_status,app_proposal_type,app_approval_dt,final_crr,final_pd,internal_score_card,crr_source,final_crr_basic_details,final_pd_basic_details,internal_score_card_basic_details,final_crr_multi_ratings,final_pd_multi_ratings,internal_score_card_multi_ratings,local_customer_id
+1000101,1000101,260315,A,NL,2026-03-15,,,,MISSING,,,,,,,LCL-IN-3201
+1000201,1000201,260218,A,RN,2026-02-18,3.5,0.02,GMIS-RT01-MR,multi_ratings,4.0,0.025,GMIS-RT01,3.5,0.02,GMIS-RT01-MR,LCL-IN-5530
+1000305,1000305,260410,A,NL,2026-04-10,3.5,0.012,GMIS-RT01,basic_details,3.5,0.012,GMIS-RT01,,,,
+1000404,1000404,260122,A,RN,2026-01-22,5.0,0.075,EXT-CC02-MR,multi_ratings,5.5,0.085,EXT-CC02,5.0,0.075,EXT-CC02-MR,LCL-IN-7711
+1000713,1000713,260512,A,RN,2026-05-12,5.5,0.105,No-GMIS,multi_ratings,6.0,0.12,No-GMIS,5.5,0.105,No-GMIS,LCL-IN-2240
+1000820,1000820,260328,A,NL,2026-03-28,4.5,0.042,GMIS-CO03,basic_details,4.5,0.042,GMIS-CO03,,,,LCL-IN-9008
+20100374,20100374,260318,A,RN,2026-03-18,4.0,0.038,GMIS-RT01-MR,multi_ratings,4.5,0.041,GMIS-RT01,4.0,0.038,GMIS-RT01-MR,LCL-DE-8810
+20100499,20100499,260427,A,NL,2026-04-27,3.5,0.022,EXT-CC02-MR,multi_ratings,4.0,0.026,EXT-CC02,3.5,0.022,EXT-CC02-MR,LCL-DE-3322
+FR100201,FR100201,260225,A,NL,2026-02-25,2.5,0.008,EXT-CC01-MR,multi_ratings,3.0,0.0095,EXT-CC01,2.5,0.008,EXT-CC01-MR,LCL-FR-4477
+FR100308,FR100308,260514,A,RN,2026-05-14,5.0,0.071,GMIS-CO03,basic_details,5.0,0.071,GMIS-CO03,,,,

@@ -1,0 +1,5 @@
+# PDHBC Copilot POC — Python dependencies
+# Only required for running code/pipeline_pandas.py locally.
+# Not needed for using Copilot Chat itself — that only needs VS Code.
+
+pandas>=2.0.0
