@@ -1,0 +1,37 @@
+{
+  "// === Copilot customization discovery ===": "",
+  "chat.promptFiles": true,
+  "chat.useCustomizationsInParentRepositories": true,
+
+  "// === Tell VS Code where to find custom agents (both naming conventions) ===": "",
+  "chat.agentFilesLocations": {
+    ".github/chatmodes": true,
+    ".github/agents": true
+  },
+  "chat.modeFilesLocations": {
+    ".github/chatmodes": true
+  },
+
+  "// === Python tooling for code/pipeline_pandas.py ===": "",
+  "python.analysis.typeCheckingMode": "basic",
+  "[python]": {
+    "editor.formatOnSave": false,
+    "editor.tabSize": 4
+  },
+
+  "// === Markdown tweaks for the docs/ folder ===": "",
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "on",
+      "strings": "on",
+      "other": "on"
+    }
+  },
+
+  "// === Files / search ===": "",
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true
+  }
+}
