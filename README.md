@@ -195,3 +195,32 @@ The previous setup only had #1. Now you have all three. The chat mode is the pri
 1. **Validate with stakeholders** using the four tests above as the demo script.
 2. **Confirm Copilot governance status** with HSBC infra — does Copilot Enterprise with data-residency exist in your tenancy? If yes, this same architecture moves to production. If not, the agent file and prompt files port directly back into the Ollama notebook as expanded RAG context.
 3. **Wire up real data** by replacing the CSVs with periodic Hadoop snapshots, or by adding a thin PySpark helper script in `code/` that Copilot can invoke through agent mode's terminal access.
+
+
+
+Here’s a tighter, pointer-based version with more weight on development areas:
+
+Feedback: Scrum Master Performance
+
+Strengths
+
+	•	Approachable and supportive when team members raise personal or individual concerns.
+	•	Good communication skills and builds rapport well across the team.
+	•	Holds solid broad-based business and domain knowledge.
+
+Areas for Development
+
+	•	Strong general business knowledge is not being effectively applied to our specific project context.
+	•	Often appears disconnected from the detailed context of meetings, which weakens actionable outcomes.
+	•	Limited openness to team input; decisions frequently move ahead without team alignment.
+	•	Team members feel their perspectives are not incorporated, leading some to disengage from approaching him.
+	•	Scrum ceremonies often digress due to lack of focused facilitation.
+	•	Jira and board management lack structure and consistency, with priorities shifting every sprint.
+	•	Minimal proactive input in the Scrum Master role; meetings tend to run on schedule alone rather than active facilitation.
+	•	A recurring gap between agreed direction and actual execution, which is difficult for the team to explain or resolve.
+
+Summary
+
+	•	He brings strong interpersonal skills and broad knowledge, but needs to focus on project-specific engagement, consistent Scrum and Jira facilitation, and genuinely incorporating team input to deliver stronger outcomes.
+
+Want me to soften any specific pointer, or trim the development list down to the top 4–5 priorities?
